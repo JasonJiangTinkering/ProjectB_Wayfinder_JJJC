@@ -1,3 +1,6 @@
+
+
+
 goalset2_makejar:
 	jar cvfe testGoal2.jar TestGoal2 *.class *.java
 
